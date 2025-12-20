@@ -507,7 +507,7 @@ export const QUESTIONNAIRE_QUESTIONS = QUESTIONNAIRE_SECTIONS.flatMap((section) 
 
 export const QUESTIONNAIRE_CHOICE_LOOKUP = Object.fromEntries(
   QUESTIONNAIRE_CHOICE_LISTS.map((list) => [list.id, list]),
-) as Record<ChoiceListId, ChoiceList>;
+) as unknown as Record<ChoiceListId, ChoiceList>;
 
 export const QUESTIONNAIRE_QUESTION_LOOKUP = Object.fromEntries(
   QUESTIONNAIRE_QUESTIONS.map((question) => [question.id, question]),

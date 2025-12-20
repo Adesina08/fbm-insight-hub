@@ -1523,9 +1523,9 @@ function determineBucketValue(
 }
 
 function buildAgeFilterOptions(records: DescriptiveSubmission[]): DescriptiveFilterOption[] {
-  const options = AGE_BUCKET_DEFINITIONS.map((definition) => ({
-    value: definition.value,
-    label: definition.label,
+  const options: DescriptiveFilterOption[] = AGE_BUCKET_DEFINITIONS.map((definition) => ({
+    value: definition.value as string,
+    label: definition.label as string,
     count: records.filter((record) => record.ageBucket === definition.value).length,
   })).filter((option) => option.count > 0);
 
@@ -1538,9 +1538,9 @@ function buildAgeFilterOptions(records: DescriptiveSubmission[]): DescriptiveFil
 }
 
 function buildParityFilterOptions(records: DescriptiveSubmission[]): DescriptiveFilterOption[] {
-  const options = PARITY_BUCKET_DEFINITIONS.map((definition) => ({
-    value: definition.value,
-    label: definition.label,
+  const options: DescriptiveFilterOption[] = PARITY_BUCKET_DEFINITIONS.map((definition) => ({
+    value: definition.value as string,
+    label: definition.label as string,
     count: records.filter((record) => record.parityBucket === definition.value).length,
   })).filter((option) => option.count > 0);
 

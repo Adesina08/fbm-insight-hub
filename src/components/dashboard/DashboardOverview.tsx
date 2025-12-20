@@ -831,7 +831,7 @@ const DashboardOverview = ({
             </div>
           </div>
           {showFilteredEmpty ? (
-            <Alert variant="secondary" className="border-border/60 bg-card/60">
+            <Alert className="border-border/60 bg-card/60">
               <AlertTitle>No respondents match the selected filters</AlertTitle>
               <AlertDescription className="text-sm text-muted-foreground">
                 Adjust one or more filters to widen the selection.
