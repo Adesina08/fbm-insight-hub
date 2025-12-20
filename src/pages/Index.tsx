@@ -574,7 +574,8 @@ const Index = () => {
       <main className="container mx-auto px-6 py-10 max-w-7xl flex-1 print-container print:px-0 print:py-0">
         <div className="print:hidden">
           <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-8 animate-fade-in print:space-y-0">
-            <TabsList className="grid w-full max-w-6xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 mx-auto h-auto p-1.5 bg-card/50 backdrop-blur-sm shadow-md gap-1">
+            <div className="sticky top-[108px] z-40 bg-gradient-to-b from-background via-background to-background/95 backdrop-blur-xl pb-4 -mx-6 px-6 pt-2">
+              <TabsList className="grid w-full max-w-6xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 mx-auto h-auto p-1.5 bg-card/80 backdrop-blur-sm shadow-md gap-1 border border-border/50">
               <TabsTrigger value="demographics" className="gap-2 data-[state=active]:bg-gradient-to-r data-[state=active]:from-primary data-[state=active]:to-chart-3 data-[state=active]:text-white data-[state=active]:shadow-md py-3">
                 <Users className="w-4 h-4" />
                 <span className="hidden sm:inline font-medium">Demographic Profile</span>
@@ -615,7 +616,8 @@ const Index = () => {
                 <BookOpen className="w-4 h-4" />
                 <span className="hidden sm:inline font-medium">Interpretation</span>
               </TabsTrigger>
-            </TabsList>
+              </TabsList>
+            </div>
 
             <TabsContent value="demographics" className="space-y-6 mt-8 print:space-y-0 print:mt-0" forceMount>
               <section className="space-y-6 print:space-y-8 print-section">

@@ -724,12 +724,12 @@ const PathDiagram = ({ regression, summary, isLoading = false, error }: PathDiag
                             fontSize="12"
                             fontWeight="500"
                             fill={getEdgeColor(edge.beta)}
-                            title={
-                              edge.from === driverNodes.norms
-                                ? `Descriptive: ${formatBeta(descriptiveInsight?.beta)} · Injunctive: ${formatBeta(injunctiveInsight?.beta)}`
-                                : undefined
-                            }
                           >
+                            <title>
+                              {edge.from === driverNodes.norms
+                                ? `Descriptive: ${formatBeta(descriptiveInsight?.beta)} · Injunctive: ${formatBeta(injunctiveInsight?.beta)}`
+                                : formatEdgeLabel(edge.beta, edge.pValue)}
+                            </title>
                             {formatEdgeLabel(edge.beta, edge.pValue)}
                           </text>
                         </g>

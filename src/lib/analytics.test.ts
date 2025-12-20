@@ -1,4 +1,4 @@
-import { describe, expect, it } from "bun:test";
+import { describe, expect, it } from "vitest";
 import { normalizeSubmissions, type RawSubmission } from "./analytics";
 
 const SAMPLE_SUBMISSION: RawSubmission = {
